@@ -28,6 +28,7 @@ const Login = () => {
   { userId: "561804972", password: "A9$kW@%r8Q", name: "561804972" },
   { userId: "289746105", password: "P@4%Xl9!K$", name: "289746105" },
   { userId: "670915834", password: "mQ$!7Zk@4%", name: "670915834" },
+  { userId: "agent1", password: "mQ$!7Zk@4%", name: "670915834" },
     
   ];
 
