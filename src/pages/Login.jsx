@@ -97,7 +97,7 @@ const Login = () => {
     <Box
       sx={{
         minHeight: "100vh",
-        background: "linear-gradient(135deg, #f7c852 0%, #f7be2f 100%)",
+        background: "linear-gradient(135deg, #1f1f1e 0%, #353331 100%)",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
@@ -113,7 +113,7 @@ const Login = () => {
             p: { xs: 2, sm: 3, md: 4 },
             borderRadius: "16px",
             boxShadow: "0 25px 70px rgba(0, 0, 0, 0.5)",
-            background: "linear-gradient(135deg, #f6c64e 0%, rgb(124, 95, 10) 100%)",
+            background: "linear-gradient(135deg,  rgb(188, 149, 34) 100%)",
             maxWidth: "100%",
             width: "100%",
             backdropFilter: "blur(10px)",
@@ -126,7 +126,7 @@ const Login = () => {
               component="img"
               src={logo}
               alt="melbet"
-              sx={{ height: { xs: 35, sm: 40 }, mb: 2, cursor: "pointer" }}
+              sx={{ height: { xs: 35, sm: 40 }, mb: 2, cursor: "pointer" ,backgroundColor:'black',borderRadius:'8px',padding:'4px 8px'}}
             />
           </Box>
 
@@ -135,7 +135,7 @@ const Login = () => {
             variant="h4"
             sx={{
               fontWeight: 700,
-              color: "#fff",
+             color: "#000000",
               textAlign: "center",
               mb: 1,
         
@@ -147,7 +147,7 @@ const Login = () => {
 
           <Typography
             sx={{
-              color: "#edeff0",
+             color: "#000000",
               textAlign: "center",
               fontSize: { xs: "0.9rem", sm: "0.95rem" },
               mb: 3,
@@ -252,7 +252,7 @@ const Login = () => {
               disabled={loading}
               sx={{
                 background: "linear-gradient(135deg, rgb(254, 189, 2) 0%, rgb(124, 95, 10) 100%)",
-                color: "#fff",
+                color: "#000000",
                 fontWeight: 700,
                 py: { xs: 1.2, sm: 1.3 },
                 fontSize: { xs: "0.9rem", sm: "1rem" },
@@ -311,7 +311,7 @@ const Login = () => {
           {/* Footer Info */}
           <Typography
             sx={{
-              color: "#fff3cd",
+              color: "#000000",
               textAlign: "center",
               fontSize: "0.8rem",
               mt: 3,

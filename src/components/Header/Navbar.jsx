@@ -118,7 +118,7 @@ const Navbar = ({ onAgentClick }) => {
 
   return (
     <AppBar position="static" sx={{ 
-      background: "linear-gradient(135deg, #8b6914 0%, #b8860b 100%)",
+      background: '#333333',
       boxShadow: "0 4px 12px rgba(139, 105, 20, 0.2)",
       py: 1 
     }}>

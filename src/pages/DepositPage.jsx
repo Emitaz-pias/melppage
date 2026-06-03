@@ -157,7 +157,7 @@ const DepositPage = () => {
             variant="h4" 
             fontWeight="bold"
             sx={{
-              background: "linear-gradient(135deg, #d4a017 0%, #b8860b 100%)",
+              background: "black",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -178,7 +178,7 @@ const DepositPage = () => {
           {user && (
             <Typography 
               sx={{
-                color: "#d4a017",
+                color: "#000000",
                 fontSize: "0.9rem",
                 fontWeight: 600,
                 mt: 1,
@@ -408,7 +408,7 @@ const DepositPage = () => {
                   sx={{
                     background: method.disabled 
                       ? "#ccc" 
-                      : "linear-gradient(135deg, rgb(254, 189, 2) 0%, black 100%)",
+                      : "linear-gradient(135deg, rgb(24, 24, 24) 0%, black 100%)",
                     color: "#fff",
                     fontWeight: 700,
                     whiteSpace: "nowrap",
