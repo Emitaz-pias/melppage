@@ -8,18 +8,19 @@ body, html {
     margin: 0;
     padding: 0;
     overflow-x: hidden;
-    width: 100%;
-    max-width: 100%;
+    width: 100vw;
+    max-width: 99vw;
 }
 
 /* Prevent horizontal scrolling on mobile */
 html, body {
   overflow-x: hidden;
-  width: 100%;
+  width: 100vw;
+  max-width: 99vw;
 }
 
 /* Ensure mobile menu does not cause horizontal scrolling */
 .drawer {
-  max-width: 100%;
+  max-width: 99vw;
   overflow-x: hidden;
 }

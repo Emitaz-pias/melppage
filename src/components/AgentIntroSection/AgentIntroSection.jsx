@@ -45,7 +45,7 @@ const AgentIntroSection = () => {
                 left: 0,
                 bottom: 0,
                 width: 270,
-                maxWidth: "70vw",
+                maxWidth: "99vw",
                 borderRadius: "20px",
                 zIndex: 2,
                 animation: "phoneShakeReal 2.5s cubic-bezier(.4,.01,.6,1) infinite",

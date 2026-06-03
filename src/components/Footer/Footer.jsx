@@ -26,7 +26,9 @@ const Footer = () => {
     <Box
       component="footer"
       sx={{
-        maxWidth: '100%',
+        maxWidth: '99vw',
+        width: '99vw',
+        margin: '0 auto',
         fontFamily: 'sans-serif',
         backgroundColor: '#333333', // Dark background
         py: { xs: 2.5, sm: 3, md: 4 }, // Responsive padding
@@ -131,8 +133,8 @@ const Footer = () => {
           if (!SHOW_KEYWORD_LINKS) return null;
 
           const keywords = [
-            'melbetSupport',
-            'melbetsupport.com',
+            'melbet-asian',
+          
             'melbet agent support',
             'melbetagent support',
             'melbet support app',
@@ -176,7 +178,7 @@ const Footer = () => {
         {/* Bottom Section: Copyright Info */}
         <Box sx={{ textAlign: 'center' }}>
           <Typography variant="caption" display="block" sx={{ color: '#b0bec5', fontSize: { xs: '0.75rem', sm: '0.8rem', md: '0.85rem' } }}>
-            Copyright © 2007-202X "melbet" — melbetsupport.com. All rights reserved.
+            Copyright © 2007-202X "melbet" — melbet-asian.com All rights reserved.
           </Typography>
           <Typography variant="caption" display="block" sx={{ color: '#b0bec5', mt: 0.75, fontSize: { xs: '0.75rem', sm: '0.8rem', md: '0.85rem' } }}>
             melbet uses cookies to enhance your website experience.
