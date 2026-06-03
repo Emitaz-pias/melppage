@@ -4,7 +4,7 @@ import Navbar from './Navbar';
 
 const Header = ({ onAgentClick }) => {
   return (
-    <Box  sx={{ position: 'relative',  maxWidth: '100vw', }}>
+    <Box  sx={{ position: 'relative',  maxWidth: '100%', width: '100%' }}>
       <Navbar onAgentClick={onAgentClick} />
       <Box />
     </Box>

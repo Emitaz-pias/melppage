@@ -26,7 +26,7 @@ const Footer = () => {
     <Box
       component="footer"
       sx={{
-        maxWidth: '100vw',
+        maxWidth: '100%',
         fontFamily: 'sans-serif',
         backgroundColor: '#333333', // Dark background
         py: { xs: 2.5, sm: 3, md: 4 }, // Responsive padding
